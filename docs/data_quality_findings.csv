@@ -1,0 +1,167 @@
+class,month,bank,col,actual_value,reason
+confirmed error,2026-06,AU Small Finance Bank,reversal_count_mn,0.4,identical to March
+confirmed error,2026-06,AU Small Finance Bank,reversal_success_pct,95.24,identical to March
+confirmed error,2026-06,Airtel Payments Bank Limited,reversal_count_mn,5.62,identical to March
+confirmed error,2026-06,Airtel Payments Bank Limited,reversal_success_pct,96.21,identical to March
+confirmed error,2026-06,Axis Bank Ltd.,reversal_count_mn,2.47,identical to March
+confirmed error,2026-06,Axis Bank Ltd.,reversal_success_pct,98.87,identical to March
+confirmed error,2026-06,Bandhan Bank Limited,reversal_count_mn,0.65,identical to March
+confirmed error,2026-06,Bandhan Bank Limited,reversal_success_pct,80.86,identical to March
+confirmed error,2026-06,Bank of Baroda,reversal_count_mn,7.24,identical to March
+confirmed error,2026-06,Bank of Baroda,reversal_success_pct,95.72,identical to March
+confirmed error,2026-06,Bank of India,reversal_count_mn,3.35,identical to March
+confirmed error,2026-06,Bank of India,reversal_success_pct,87.46,identical to March
+confirmed error,2026-06,Bank of Maharashtra,reversal_count_mn,0.88,identical to March
+confirmed error,2026-06,Bank of Maharashtra,reversal_success_pct,86.45,identical to March
+confirmed error,2026-06,Canara Bank,reversal_count_mn,4.46,identical to March
+confirmed error,2026-06,Canara Bank,reversal_success_pct,87.34,identical to March
+confirmed error,2026-06,Central Bank of India,reversal_count_mn,2.59,identical to March
+confirmed error,2026-06,Central Bank of India,reversal_success_pct,79.93,identical to March
+confirmed error,2026-06,Chaitanya Godavari Grameena Bank,reversal_count_mn,0.4,identical to March
+confirmed error,2026-06,Chaitanya Godavari Grameena Bank,reversal_success_pct,42.77,identical to March
+confirmed error,2026-06,City Union Bank,reversal_count_mn,0.19,identical to March
+confirmed error,2026-06,City Union Bank,reversal_success_pct,99.85,identical to March
+confirmed error,2026-06,Dbs Bank India Limited,reversal_count_mn,0.1,identical to March
+confirmed error,2026-06,Dbs Bank India Limited,reversal_success_pct,94.05,identical to March
+confirmed error,2026-06,ESAF Small Finance Bank Ltd,reversal_count_mn,0.18,identical to March
+confirmed error,2026-06,ESAF Small Finance Bank Ltd,reversal_success_pct,91.69,identical to March
+confirmed error,2026-06,Equitas Small Finance Bank,reversal_count_mn,0.11,identical to March
+confirmed error,2026-06,Equitas Small Finance Bank,reversal_success_pct,94.56,identical to March
+confirmed error,2026-06,Federal Bank Ltd.,reversal_count_mn,0.67,identical to March
+confirmed error,2026-06,Federal Bank Ltd.,reversal_success_pct,99.8,identical to March
+confirmed error,2026-06,Fino Payments Bank Ltd.,reversal_count_mn,1.87,identical to March
+confirmed error,2026-06,Fino Payments Bank Ltd.,reversal_success_pct,93.99,identical to March
+confirmed error,2026-06,HDFC Bank Ltd.,reversal_count_mn,4.01,identical to March
+confirmed error,2026-06,HDFC Bank Ltd.,reversal_success_pct,97.27,identical to March
+confirmed error,2026-06,ICICI Bank Ltd.,reversal_count_mn,1.68,identical to March
+confirmed error,2026-06,ICICI Bank Ltd.,reversal_success_pct,92.14,identical to March
+confirmed error,2026-06,IDBI Bank Ltd.,reversal_count_mn,0.98,identical to March
+confirmed error,2026-06,IDBI Bank Ltd.,reversal_success_pct,69.46,identical to March
+confirmed error,2026-06,IDFC Bank Ltd.,reversal_count_mn,0.35,identical to March
+confirmed error,2026-06,IDFC Bank Ltd.,reversal_success_pct,95.29,identical to March
+confirmed error,2026-06,India Post Payments Bank Limited,reversal_count_mn,6.49,identical to March
+confirmed error,2026-06,India Post Payments Bank Limited,reversal_success_pct,92.88,identical to March
+confirmed error,2026-06,Indian Bank,reversal_count_mn,2.7,identical to March
+confirmed error,2026-06,Indian Bank,reversal_success_pct,73.06,identical to March
+confirmed error,2026-06,Indian Overseas Bank,reversal_count_mn,1.43,identical to March
+confirmed error,2026-06,Indian Overseas Bank,reversal_success_pct,98.97,identical to March
+confirmed error,2026-06,Indusind Bank Ltd.,reversal_count_mn,1.2,identical to March
+confirmed error,2026-06,Indusind Bank Ltd.,reversal_success_pct,83.1,identical to March
+confirmed error,2026-06,Jio Payments Bank Ltd,reversal_count_mn,1.49,identical to March
+confirmed error,2026-06,Jio Payments Bank Ltd,reversal_success_pct,98.74,identical to March
+confirmed error,2026-06,Karnataka Bank Ltd.,reversal_count_mn,0.59,identical to March
+confirmed error,2026-06,Karnataka Bank Ltd.,reversal_success_pct,91.13,identical to March
+confirmed error,2026-06,Karnataka Gramin Bank,reversal_count_mn,0.36,identical to March
+confirmed error,2026-06,Karnataka Gramin Bank,reversal_success_pct,55.12,identical to March
+confirmed error,2026-06,Karur Vysya Bank,reversal_count_mn,0.38,identical to March
+confirmed error,2026-06,Karur Vysya Bank,reversal_success_pct,83.86,identical to March
+confirmed error,2026-06,Kerala Gramin Bank,reversal_count_mn,0.16,identical to March
+confirmed error,2026-06,Kerala Gramin Bank,reversal_success_pct,89.49,identical to March
+confirmed error,2026-06,Kotak Mahindra Bank,reversal_count_mn,3.74,identical to March
+confirmed error,2026-06,Kotak Mahindra Bank,reversal_success_pct,94.53,identical to March
+confirmed error,2026-06,Maharashtra Gramin Bank,reversal_count_mn,0.35,identical to March
+confirmed error,2026-06,Maharashtra Gramin Bank,reversal_success_pct,37.78,identical to March
+confirmed error,2026-06,NSDL Payments Bank Limited,reversal_count_mn,1.33,identical to March
+confirmed error,2026-06,NSDL Payments Bank Limited,reversal_success_pct,90.81,identical to March
+confirmed error,2026-06,Punjab And Sind Bank,reversal_count_mn,0.4,identical to March
+confirmed error,2026-06,Punjab And Sind Bank,reversal_success_pct,90.35,identical to March
+confirmed error,2026-06,Punjab National Bank,reversal_count_mn,7.22,identical to March
+confirmed error,2026-06,Punjab National Bank,reversal_success_pct,97.79,identical to March
+confirmed error,2026-06,Rajasthan Marudhara Gramin Bank,reversal_count_mn,0.48,identical to March
+confirmed error,2026-06,Rajasthan Marudhara Gramin Bank,reversal_success_pct,94.64,identical to March
+confirmed error,2026-06,Saraswat Co-Operative Bank,reversal_count_mn,0.12,identical to March
+confirmed error,2026-06,Saraswat Co-Operative Bank,reversal_success_pct,74.63,identical to March
+confirmed error,2026-06,Sarva Haryana Gramin Bank,reversal_count_mn,0.22,identical to March
+confirmed error,2026-06,Sarva Haryana Gramin Bank,reversal_success_pct,84.51,identical to March
+confirmed error,2026-06,Slice Small Finance Bank Limited,reversal_count_mn,0.29,identical to March
+confirmed error,2026-06,Slice Small Finance Bank Limited,reversal_success_pct,88.41,identical to March
+confirmed error,2026-06,State Bank of India,reversal_count_mn,21.46,identical to March
+confirmed error,2026-06,State Bank of India,reversal_success_pct,98.75,identical to March
+confirmed error,2026-06,Tamilnad Mercantile Bank Limited,reversal_count_mn,0.19,identical to March
+confirmed error,2026-06,Tamilnad Mercantile Bank Limited,reversal_success_pct,90.27,identical to March
+confirmed error,2026-06,Telangana Grameena Bank,reversal_count_mn,0.17,identical to March
+confirmed error,2026-06,Telangana Grameena Bank,reversal_success_pct,90.28,identical to March
+confirmed error,2026-06,The Jammu & Kashmir Bank Limited,reversal_count_mn,0.6,identical to March
+confirmed error,2026-06,The South Indian Bank Limited,reversal_count_mn,0.15,identical to March
+confirmed error,2026-06,The South Indian Bank Limited,reversal_success_pct,98.35,identical to March
+confirmed error,2026-06,UCO Bank,reversal_count_mn,1.49,identical to March
+confirmed error,2026-06,UCO Bank,reversal_success_pct,95.48,identical to March
+confirmed error,2026-06,Ujjivan Small Finance Bank Limited,reversal_count_mn,0.3,identical to March
+confirmed error,2026-06,Ujjivan Small Finance Bank Limited,reversal_success_pct,92.18,identical to March
+confirmed error,2026-06,Union Bank of India,reversal_count_mn,5.5,identical to March
+confirmed error,2026-06,Union Bank of India,reversal_success_pct,84.64,identical to March
+confirmed error,2026-06,Uttar Pradesh Gramin Bank,reversal_count_mn,2.77,identical to March
+confirmed error,2026-06,Uttar Pradesh Gramin Bank,reversal_success_pct,43.14,identical to March
+confirmed error,2026-06,Yes Bank Ltd.,reversal_count_mn,0.38,identical to March
+confirmed error,2026-06,Yes Bank Ltd.,reversal_success_pct,86.84,identical to March
+edge case,2026-01,One Mobikwik Systems Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-01,Tri O Tech Solutions Private Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-02,Tri O Tech Solutions Private Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-03,Tri O Tech Solutions Private Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-04,One Mobikwik Systems Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-04,Tri O Tech Solutions Private Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-05,One Mobikwik Systems Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-05,Tri O Tech Solutions Private Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-06,One Mobikwik Systems Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-06,Tri O Tech Solutions Private Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-07,One Mobikwik Systems Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-07,Tri O Tech Solutions Private Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-08,One Mobikwik Systems Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-08,Tri O Tech Solutions Private Limited,reversal_count_mn,,"NULL count (source shows ""-""); success % is meaningless"
+edge case,2026-09,One Mobikwik Systems Limited,reversal_count_mn,0.0,zero count; success % is undefined
+edge case,2026-09,Tri O Tech Solutions Private Limited,reversal_count_mn,0.0,zero count; success % is undefined
+edge case,2026-10,One Mobikwik Systems Limited,reversal_count_mn,0.0,zero count; success % is undefined
+edge case,2026-10,Tri O Tech Solutions Private Limited,reversal_count_mn,0.0,zero count; success % is undefined
+edge case,2026-11,One Mobikwik Systems Limited,reversal_count_mn,0.0,zero count; success % is undefined
+edge case,2026-11,Tri O Tech Solutions Private Limited,reversal_count_mn,0.0,zero count; success % is undefined
+potential anomaly,2026-01,Tri O Tech Solutions Private Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-02,AU Small Finance Bank,reversal_success_pct,52.09,outlier; bank median 88.31
+potential anomaly,2026-02,NSDL Payments Bank Limited,td_pct,4.88,outlier; bank median 1.10
+potential anomaly,2026-02,Sarva Haryana Gramin Bank,reversal_success_pct,49.96,outlier; bank median 84.51
+potential anomaly,2026-02,Tri O Tech Solutions Private Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-03,Maharashtra Gramin Bank,td_pct,3.46,outlier; bank median 1.23
+potential anomaly,2026-03,Tri O Tech Solutions Private Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-03,Uttar Pradesh Gramin Bank,td_pct,10.17,outlier; bank median 2.93
+potential anomaly,2026-04,Bank of India,reversal_success_pct,1.08,outlier; bank median 87.46
+potential anomaly,2026-04,Dbs Bank India Limited,reversal_success_pct,100.0,exactly 0% or 100% on a positive count
+potential anomaly,2026-04,Indian Bank,reversal_success_pct,17.92,outlier; bank median 91.66
+potential anomaly,2026-04,One Mobikwik Systems Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-04,Rajasthan Marudhara Gramin Bank,td_pct,6.03,outlier; bank median 1.18
+potential anomaly,2026-04,Tri O Tech Solutions Private Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-05,One Mobikwik Systems Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-05,Tri O Tech Solutions Private Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-06,One Mobikwik Systems Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-06,Punjab And Sind Bank,td_pct,3.11,outlier; bank median 0.71
+potential anomaly,2026-06,Tri O Tech Solutions Private Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-07,One Mobikwik Systems Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-07,Rajasthan Marudhara Gramin Bank,td_pct,5.63,outlier; bank median 1.18
+potential anomaly,2026-07,Telangana Grameena Bank,reversal_count_mn,0.576903,outlier; bank median 0.21
+potential anomaly,2026-07,Tri O Tech Solutions Private Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-08,AU Small Finance Bank,reversal_success_pct,100.0,exactly 0% or 100% on a positive count
+potential anomaly,2026-08,Bandhan Bank Limited,reversal_success_pct,0.79,outlier; bank median 84.24
+potential anomaly,2026-08,City Union Bank,reversal_success_pct,14.34,outlier; bank median 99.75
+potential anomaly,2026-08,Dbs Bank India Limited,reversal_success_pct,6.06,outlier; bank median 92.92
+potential anomaly,2026-08,Fino Payments Bank Ltd.,reversal_success_pct,8.86,outlier; bank median 85.37
+potential anomaly,2026-08,HDFC Bank Ltd.,reversal_success_pct,100.0,exactly 0% or 100% on a positive count
+potential anomaly,2026-08,ICICI Bank Ltd.,reversal_success_pct,1.73,outlier; bank median 92.14
+potential anomaly,2026-08,Kerala Gramin Bank,reversal_success_pct,0.08,outlier; bank median 84.11
+potential anomaly,2026-08,Kotak Mahindra Bank,reversal_success_pct,2.88,outlier; bank median 95.15
+potential anomaly,2026-08,Maharashtra Gramin Bank,reversal_success_pct,0.0,outlier; bank median 51.88
+potential anomaly,2026-08,Maharashtra Gramin Bank,reversal_success_pct,0.0,exactly 0% or 100% on a positive count
+potential anomaly,2026-08,One Mobikwik Systems Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-08,Punjab And Sind Bank,reversal_success_pct,55.94,outlier; bank median 86.12
+potential anomaly,2026-08,Sarva Haryana Gramin Bank,reversal_success_pct,14.25,outlier; bank median 84.51
+potential anomaly,2026-08,Slice Small Finance Bank Limited,reversal_success_pct,100.0,exactly 0% or 100% on a positive count
+potential anomaly,2026-08,Tri O Tech Solutions Private Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-08,Ujjivan Small Finance Bank Limited,reversal_success_pct,100.0,exactly 0% or 100% on a positive count
+potential anomaly,2026-09,Kotak Mahindra Bank,reversal_success_pct,63.4,outlier; bank median 95.15
+potential anomaly,2026-09,One Mobikwik Systems Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-09,Tri O Tech Solutions Private Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-10,Kerala Gramin Bank,reversal_count_mn,0.365801,outlier; bank median 0.18
+potential anomaly,2026-10,One Mobikwik Systems Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-10,Tri O Tech Solutions Private Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-11,Equitas Small Finance Bank,reversal_count_mn,0.222059,outlier; bank median 0.11
+potential anomaly,2026-11,Equitas Small Finance Bank,reversal_success_pct,36.69,outlier; bank median 86.46
+potential anomaly,2026-11,Kerala Gramin Bank,reversal_count_mn,0.542347,outlier; bank median 0.18
+potential anomaly,2026-11,One Mobikwik Systems Limited,approved_pct,100.0,"100% approval, no declines reported"
+potential anomaly,2026-11,Tri O Tech Solutions Private Limited,approved_pct,100.0,"100% approval, no declines reported"
